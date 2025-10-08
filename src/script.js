@@ -81,7 +81,7 @@ function animate() {
 // INTRO ANIMATION (replicates WebGi intro)
 function introAnimation() {
   const tl = gsap.timeline();
-  tl.to(".loader", { x: "150%", duration: 0.8, ease: "power4.inOut" })
+  tl.to(".loader", { x: "150%", duration: 0.8, ease: "power4.inOut", delay: 1 })
     .fromTo(
       camera.position,
       { x: 3.6, y: -0.04, z: -3.93 },
