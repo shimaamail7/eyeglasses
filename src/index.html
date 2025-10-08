@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Eyeglasses — Scroll Experience</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+      <div class="progress" id="progress"></div>
+      <p>Loading Eyeglasses...</p>
+    </div>
+
+    <!-- Header (simple) -->
+    <header class="header">
+      <div class="header--container">
+        <div class="header--brand">Brand</div>
+        <ul class="header--menu">
+          <li>Features</li>
+          <li>Experience</li>
+          <li>Buy now</li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Pinned canvas container -->
+    <div id="canvas-wrap">
+      <canvas id="webgi-canvas"></canvas>
+      <div id="no-webgl" class="no-webgl" hidden>
+        <p>
+          Your browser or GPU doesn't support WebGL. Try Firefox or enable
+          hardware acceleration.
+        </p>
+      </div>
+    </div>
+
+    <!-- Content sections (each section has its own left text) -->
+    <main>
+      <section class="section cam-view-1">
+        <div class="content-left">
+          <h2>Always shoot like a</h2>
+          <h1>Pro</h1>
+          <p>
+            Discover our most advanced optical series yet: refined frames,
+            premium lenses, and unrivaled comfort.
+          </p>
+          <button class="cta">Know more</button>
+        </div>
+        <div class="spacer"></div>
+      </section>
+
+      <section class="section cam-view-2">
+        <div class="content-right">
+          <h2>Precision</h2>
+          <h1>Clarity</h1>
+          <p>
+            Engineered lenses that deliver crisp, true-to-life vision with
+            reduced glare and improved contrast.
+          </p>
+        </div>
+        <div class="spacer"></div>
+      </section>
+
+      <section class="section cam-view-3">
+        <div class="content-left">
+          <h2>Lightweight</h2>
+          <h1>Power</h1>
+          <p>
+            Durable, featherlight frames crafted to last — comfort that adapts
+            to your day.
+          </p>
+        </div>
+        <div class="spacer"></div>
+      </section>
+
+      <section class="section cam-view-4">
+        <div class="content-left">
+          <h2>Adaptive</h2>
+          <h1>Autofocus</h1>
+          <p>
+            Smart lenses that adjust dynamically to your environment, keeping
+            what matters sharp.
+          </p>
+        </div>
+        <div class="spacer"></div>
+      </section>
+
+      <section class="section cam-view-5">
+        <div class="content-right">
+          <h2></h2>
+          <h1></h1>
+        </div>
+        <div class="spacer"></div>
+      </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
